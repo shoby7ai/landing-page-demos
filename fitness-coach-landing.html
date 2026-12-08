@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coach Elena Ruiz — Strength That Fits Real Life | Demo Landing Page</title>
+<meta name="description" content="Online strength coaching with Elena Ruiz. Personal training plans, nutrition that fits your life, and weekly check-ins. Book a free intro call.">
+<style>
+  :root{--ink:#101418;--paper:#f6f7f5;--lime:#c8f04a;--deep:#123332;--coral:#ff6b4a;--muted:#5c6670}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;background:rgba(246,247,245,.96);border-bottom:1px solid #e2e6e0;z-index:10}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+  .logo{font-weight:900;font-size:1.25rem;letter-spacing:-.5px}
+  .logo span{color:var(--coral)}
+  nav ul{display:flex;gap:26px;list-style:none;font-size:.92rem}
+  nav ul a:hover{color:var(--coral)}
+  .btn{display:inline-block;background:var(--ink);color:#fff;padding:13px 28px;border-radius:999px;font-weight:bold;font-size:.95rem;border:none;cursor:pointer}
+  .btn:hover{background:#000}
+  .btn.lime{background:var(--lime);color:var(--ink)}
+  .btn.lime:hover{background:#b5dd33}
+  .hero{background:var(--deep);color:#f2f7f0;padding:96px 0 84px}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+  .hero h1{font-size:clamp(2.2rem,6vw,3.5rem);line-height:1.08;letter-spacing:-1px;margin-bottom:18px}
+  .hero h1 em{color:var(--lime);font-style:normal}
+  .hero p{font-size:1.12rem;opacity:.9;max-width:520px;margin-bottom:28px}
+  .hero .btn{margin:0 8px 8px 0}
+  .statcard{background:#1d4a46;border:1px solid #2c5f59;border-radius:20px;padding:30px}
+  .statcard .row{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #2c5f59}
+  .statcard .row:last-child{border-bottom:none}
+  .statcard b{font-size:1.7rem;color:var(--lime)}
+  .statcard span{opacity:.85;font-size:.95rem}
+  section{padding:72px 0}
+  h2{font-size:clamp(1.6rem,4vw,2.2rem);letter-spacing:-.5px;text-align:center;margin-bottom:8px}
+  .sub{text-align:center;color:var(--muted);max-width:560px;margin:0 auto 42px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+  .card{background:#fff;border:1px solid #e2e6e0;border-radius:16px;padding:26px}
+  .card .n{font-size:.85rem;font-weight:bold;color:var(--coral);letter-spacing:1px}
+  .card h3{font-size:1.2rem;margin:8px 0 6px}
+  .card p{font-size:.95rem;color:#4a545e}
+  .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+  .plan{background:#fff;border:2px solid #e2e6e0;border-radius:18px;padding:30px;position:relative}
+  .plan.hot{border-color:var(--ink)}
+  .plan .tag{position:absolute;top:-13px;left:24px;background:var(--lime);font-size:.8rem;font-weight:bold;padding:4px 12px;border-radius:999px}
+  .plan h3{font-size:1.25rem}
+  .plan .price{font-size:2.2rem;font-weight:900;margin:10px 0 4px}
+  .plan .price small{font-size:.9rem;font-weight:normal;color:var(--muted)}
+  .plan ul{list-style:none;margin:18px 0 24px}
+  .plan li{padding:7px 0;border-bottom:1px solid #eef1ec;font-size:.95rem}
+  .plan li:before{content:"✓ ";color:var(--coral);font-weight:bold}
+  .plan .btn{width:100%;text-align:center}
+  .quote{background:#fff;border:1px solid #e2e6e0;border-radius:16px;padding:26px;font-style:italic}
+  .quote b{display:block;margin-top:12px;font-style:normal;font-size:.9rem}
+  .faq{max-width:680px;margin:0 auto}
+  .faq details{background:#fff;border:1px solid #e2e6e0;border-radius:12px;padding:16px 20px;margin-bottom:12px}
+  .faq summary{font-weight:bold;cursor:pointer}
+  .faq p{margin-top:10px;color:#4a545e;font-size:.95rem}
+  form{max-width:560px;margin:0 auto;background:#fff;border:1px solid #e2e6e0;border-radius:16px;padding:28px}
+  label{display:block;font-size:.9rem;font-weight:bold;margin:14px 0 6px}
+  input,select,textarea{width:100%;padding:11px 12px;border:1px solid #cfd6cf;border-radius:8px;font-size:1rem;font-family:inherit}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--lime)}
+  form .btn{width:100%;margin-top:20px}
+  .ok{display:none;margin-top:16px;background:#e7f3e7;border:1px solid #9ec89e;color:#2c5a2c;padding:12px;border-radius:8px}
+  footer{background:var(--ink);color:#aeb6b0;padding:36px 0;text-align:center;font-size:.9rem}
+  footer b{color:var(--lime)}
+  @media(max-width:720px){.hero .wrap{grid-template-columns:1fr}nav ul{display:none}.hero{padding:64px 0 56px}section{padding:48px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#">ELENA<span>RUIZ</span> COACHING</a>
+  <ul><li><a href="#how">How it works</a></li><li><a href="#plans">Plans</a></li><li><a href="#results">Results</a></li><li><a href="#faq">FAQ</a></li></ul>
+  <a class="btn" href="#call">Free Intro Call</a>
+</nav></div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Get strong.<br><em>Keep your life.</em></h1>
+    <p>Online strength coaching for busy people — 3 sessions a week, food that fits your real schedule, and a coach who actually replies. No crash diets. No 5am bootcamps.</p>
+    <a class="btn lime" href="#call">Book a Free Intro Call</a>
+    <a class="btn" href="#plans" style="background:transparent;border:2px solid #f2f7f0">See Plans</a>
+  </div>
+  <div class="statcard">
+    <div class="row"><b>320+</b><span>clients coached</span></div>
+    <div class="row"><b>94%</b><span>still training after 6 months</span></div>
+    <div class="row"><b>8 yrs</b><span>coaching experience</span></div>
+    <div class="row"><b>3×/wk</b><span>45-minute sessions</span></div>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <p class="sub">Simple, honest, and built around your week — not the other way round.</p>
+  <div class="cards">
+    <div class="card"><div class="n">STEP 01</div><h3>Free intro call</h3><p>20 minutes. We talk goals, injuries, schedule and food. You decide if it's a fit — no pressure, no sales script.</p></div>
+    <div class="card"><div class="n">STEP 02</div><h3>Your plan, built for you</h3><p>A training plan for your gym (or living room) and a nutrition framework that keeps the foods you actually like.</p></div>
+    <div class="card"><div class="n">STEP 03</div><h3>Train + check in weekly</h3><p>Video form checks, a weekly message review, and plan tweaks every 4 weeks as you get stronger.</p></div>
+  </div>
+</div></section>
+
+<section id="plans" style="background:#fff;border-top:1px solid #e2e6e0;border-bottom:1px solid #e2e6e0"><div class="wrap">
+  <h2>Coaching plans</h2>
+  <p class="sub">Month to month. Cancel anytime with 7 days' notice.</p>
+  <div class="plans">
+    <div class="plan"><h3>Starter</h3><div class="price">$99<small> / month</small></div>
+      <ul><li>Personal training plan</li><li>Monthly check-in call</li><li>Exercise video library</li><li>Email support</li></ul>
+      <a class="btn" href="#call">Start with Starter</a></div>
+    <div class="plan hot"><span class="tag">MOST POPULAR</span><h3>Signature</h3><div class="price">$179<small> / month</small></div>
+      <ul><li>Everything in Starter</li><li>Weekly video form checks</li><li>Nutrition framework + tweaks</li><li>WhatsApp support, same day</li></ul>
+      <a class="btn lime" href="#call">Start with Signature</a></div>
+    <div class="plan"><h3>1-on-1 Live</h3><div class="price">$349<small> / month</small></div>
+      <ul><li>Everything in Signature</li><li>2 live video sessions / week</li><li>Real-time coaching &amp; cues</li><li>Priority replies</li></ul>
+      <a class="btn" href="#call">Start with 1-on-1</a></div>
+  </div>
+</div></section>
+
+<section id="results"><div class="wrap">
+  <h2>Results from real clients</h2>
+  <p class="sub">No before/after gimmicks — just what changed.</p>
+  <div class="cards">
+    <div class="quote">"Down 9kg in five months, but the real win is I actually enjoy training now. Elena rebuilt my routine around my night shifts."<b>— Sam, 34, nurse · Signature plan</b></div>
+    <div class="quote">"I deadlifted my bodyweight for the first time at 47. The weekly form checks are the reason my back never hurt."<b>— Priya, 47, teacher · Signature plan</b></div>
+    <div class="quote">"Cancelled two other coaches before this. First one who asked about my food instead of handing me a 1,200-calorie sheet."<b>— Marco, 29, new dad · Starter plan</b></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2>Questions, answered</h2>
+  <p class="sub">Anything else — ask on the free call.</p>
+  <div class="faq">
+    <details><summary>Do I need a gym membership?</summary><p>No. Plans are built for your setup — full gym, home dumbbells, or bodyweight only. Tell us what you have and we program around it.</p></details>
+    <details><summary>I've never lifted before. Is this for me?</summary><p>Yes — about half of new clients have never followed a program. The first two weeks are technique-first, light weights, lots of video feedback.</p></details>
+    <details><summary>What if my schedule changes?</summary><p>Plans flex week to week. Miss a session and we move it — the plan bends, it doesn't break. No guilt, no lectures.</p></details>
+  </div>
+</div></section>
+
+<section id="call"><div class="wrap">
+  <h2>Book your free intro call</h2>
+  <p class="sub">20 minutes, video or phone. Leave with a clear next step whether you sign up or not.</p>
+  <form id="callForm">
+    <label for="name">Your name</label>
+    <input id="name" required placeholder="e.g. Jordan Lee">
+    <label for="email">Email</label>
+    <input id="email" type="email" required placeholder="you@example.com">
+    <label for="goal">Your main goal</label>
+    <select id="goal"><option>Get stronger</option><option>Lose weight</option><option>Build muscle</option><option>Stay consistent</option></select>
+    <label for="notes">Anything I should know? (optional)</label>
+    <textarea id="notes" rows="3" placeholder="Injuries, schedule, gym access..."></textarea>
+    <button class="btn lime" type="submit">Request My Free Call</button>
+    <div class="ok" id="okMsg">Thank you! We'll email you within a day to confirm your call time.</div>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <b>ELENA RUIZ COACHING</b> — Online strength coaching · Certified CSCS · Replies within 24 hours<br>
+  Demo landing page built as a portfolio sample.
+</div></footer>
+
+<script>
+  document.getElementById('callForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('name').value.trim();
+    var email=document.getElementById('email').value.trim();
+    var msg=document.getElementById('okMsg');
+    if(!name||!email||email.indexOf('@')<0){msg.style.display='block';msg.textContent='Please add your name and a valid email first.';return;}
+    msg.style.display='block';
+    msg.textContent='Thank you, '+name+'! We will email '+email+' within a day to confirm your free call.';
+  });
+</script>
+</body>
+</html>

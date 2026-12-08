@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saffron &amp; Smoke — Wood-Fired Kitchen | Demo Landing Page</title>
+<meta name="description" content="Saffron & Smoke — a wood-fired neighbourhood restaurant. Seasonal menu, family dining, private events. Book a table in under a minute.">
+<style>
+  :root{--ink:#1c1410;--cream:#faf3e7;--saffron:#e08a1e;--ember:#b4451f;--leaf:#3f6b4f;--muted:#7a6a5c}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--cream);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;background:rgba(250,243,231,.96);border-bottom:1px solid #eadfce;z-index:10}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+  .logo{font-size:1.4rem;font-weight:bold;letter-spacing:.5px}
+  .logo span{color:var(--ember)}
+  nav ul{display:flex;gap:26px;list-style:none;font-family:Arial,sans-serif;font-size:.92rem}
+  nav ul a:hover{color:var(--ember)}
+  .btn{display:inline-block;background:var(--ember);color:#fff;padding:12px 26px;border-radius:999px;font-family:Arial,sans-serif;font-weight:bold;font-size:.95rem;border:none;cursor:pointer}
+  .btn:hover{background:#93371a}
+  .btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+  .hero{background:linear-gradient(135deg,#2b1a12 0%,#5a2c14 55%,#8a4a1c 100%);color:#fdf6ea;padding:90px 0 80px;text-align:center}
+  .hero h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.15;margin-bottom:16px}
+  .hero h1 em{color:#f5b942;font-style:normal}
+  .hero p{max-width:620px;margin:0 auto 28px;font-size:1.15rem;opacity:.92}
+  .hero .btn{margin:0 6px 8px}
+  .strip{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-top:36px;font-family:Arial,sans-serif;font-size:.9rem;opacity:.85}
+  section{padding:70px 0}
+  h2{font-size:clamp(1.6rem,4vw,2.2rem);text-align:center;margin-bottom:8px}
+  .sub{text-align:center;color:var(--muted);max-width:560px;margin:0 auto 40px;font-family:Arial,sans-serif}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+  .card{background:#fff;border:1px solid #eadfce;border-radius:16px;padding:26px}
+  .card .icon{font-size:2rem;margin-bottom:10px}
+  .card h3{font-size:1.2rem;margin-bottom:6px}
+  .card p{font-family:Arial,sans-serif;font-size:.95rem;color:#5b4c40}
+  .menu{background:#fff;border-top:1px solid #eadfce;border-bottom:1px solid #eadfce}
+  .dish{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px dashed #e0d2bd;font-family:Arial,sans-serif}
+  .dish:last-child{border-bottom:none}
+  .dish b{font-family:Georgia,serif;font-size:1.05rem}
+  .dish small{display:block;color:var(--muted)}
+  .price{color:var(--ember);font-weight:bold;white-space:nowrap}
+  .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+  .quote{background:var(--leaf);color:#eef5ee;border-radius:16px;padding:26px;font-style:italic}
+  .quote b{display:block;margin-top:12px;font-style:normal;font-family:Arial,sans-serif;font-size:.9rem}
+  form{max-width:560px;margin:0 auto;background:#fff;border:1px solid #eadfce;border-radius:16px;padding:28px}
+  label{display:block;font-family:Arial,sans-serif;font-size:.9rem;font-weight:bold;margin:14px 0 6px}
+  input,select,textarea{width:100%;padding:11px 12px;border:1px solid #d8c8b2;border-radius:8px;font-size:1rem;font-family:Arial,sans-serif;background:#fffdf8}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--saffron)}
+  form .btn{width:100%;margin-top:20px}
+  .ok{display:none;margin-top:16px;background:#e7f3e7;border:1px solid #9ec89e;color:#2c5a2c;padding:12px;border-radius:8px;font-family:Arial,sans-serif}
+  footer{background:var(--ink);color:#d8c8b2;padding:36px 0;text-align:center;font-family:Arial,sans-serif;font-size:.9rem}
+  footer b{color:#f5b942}
+  @media(max-width:640px){nav ul{display:none}.hero{padding:64px 0 56px}section{padding:48px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#">Saffron <span>&amp;</span> Smoke</a>
+  <ul><li><a href="#menu">Menu</a></li><li><a href="#visit">Visit</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#book">Book a Table</a></li></ul>
+  <a class="btn" href="#book">Reserve</a>
+</nav></div></header>
+
+<section class="hero"><div class="wrap">
+  <h1>Wood-fired cooking,<br><em>served like family.</em></h1>
+  <p>Seasonal dishes from a live oak fire, baked bread every morning, and a dining room where nobody rushes you out the door.</p>
+  <a class="btn" href="#book">Book a Table</a>
+  <a class="btn ghost" href="#menu" style="color:#fdf6ea;border-color:#fdf6ea">See the Menu</a>
+  <div class="strip"><span>★ 4.9 — 1,240 reviews</span><span>Open Tue–Sun, 5–11pm</span><span>Family-run since 2016</span></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Why people come back</h2>
+  <p class="sub">Three simple things, done properly every single night.</p>
+  <div class="cards">
+    <div class="card"><div class="icon">🔥</div><h3>Live-fire kitchen</h3><p>Everything worth eating touches oak smoke first — steaks, whole fish, flatbreads, even the butter.</p></div>
+    <div class="card"><div class="icon">🌿</div><h3>Seasonal, local menu</h3><p>The menu changes with the market. If it isn't in season, it isn't on the plate.</p></div>
+    <div class="card"><div class="icon">🍷</div><h3>Honest wine list</h3><p>Forty bottles, all under $60, picked to drink with food — not to impress a shelf.</p></div>
+  </div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+  <h2>Tonight's menu</h2>
+  <p class="sub">A few favourites from the fire. The full menu changes weekly.</p>
+  <div class="dish"><div><b>Smoked short rib</b><small>12-hour oak smoke, charred spring onion, bone-marrow jus</small></div><span class="price">$28</span></div>
+  <div class="dish"><div><b>Whole branzino</b><small>Wood-grilled, salsa verde, fennel &amp; orange salad</small></div><span class="price">$26</span></div>
+  <div class="dish"><div><b>Ember flatbread</b><small>Wild mushrooms, taleggio, thyme, truffle honey</small></div><span class="price">$16</span></div>
+  <div class="dish"><div><b>Burnt honey panna cotta</b><small>Smoked cream, bee pollen, oat crumble</small></div><span class="price">$11</span></div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+  <h2>What guests say</h2>
+  <p class="sub">Real words from the reservation book.</p>
+  <div class="cols">
+    <div class="quote">"The short rib alone is worth the drive across town. We booked again before dessert arrived."<b>— Maya R., regular since 2019</b></div>
+    <div class="quote">"Booked it for my parents' anniversary. The staff made it feel like a private dinner, not a restaurant table."<b>— Daniel K., private dining</b></div>
+  </div>
+</div></section>
+
+<section id="book"><div class="wrap">
+  <h2>Book a table</h2>
+  <p class="sub">Takes under a minute. We confirm every booking by text within the hour.</p>
+  <form id="bookForm">
+    <label for="name">Your name</label>
+    <input id="name" required placeholder="e.g. Alex Morgan">
+    <label for="date">Date</label>
+    <input id="date" type="date" required>
+    <label for="party">Party size</label>
+    <select id="party"><option>2 people</option><option>3 people</option><option>4 people</option><option>5 people</option><option>6+ people</option></select>
+    <label for="notes">Anything we should know? (optional)</label>
+    <textarea id="notes" rows="3" placeholder="Birthday, allergies, window seat..."></textarea>
+    <button class="btn" type="submit">Request Booking</button>
+    <div class="ok" id="okMsg">Thank you! Your request is in — we'll text you shortly to confirm.</div>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <b>Saffron &amp; Smoke</b> — 14 Ember Lane, Old Town · Tue–Sun 5–11pm · (555) 014-2016<br>
+  Demo landing page built as a portfolio sample.
+</div></footer>
+
+<script>
+  document.getElementById('bookForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('name').value.trim();
+    var date=document.getElementById('date').value;
+    var msg=document.getElementById('okMsg');
+    if(!name||!date){msg.style.display='block';msg.textContent='Please add your name and a date first.';return;}
+    msg.style.display='block';
+    msg.textContent='Thank you, '+name+'! Your table request for '+date+' is in — we will text you shortly to confirm.';
+  });
+</script>
+</body>
+</html>
